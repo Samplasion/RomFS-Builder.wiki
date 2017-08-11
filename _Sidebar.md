@@ -1,0 +1,1 @@
+>This is not by me. I've forked [SciresM's Repo](https://github.com/SciresM/RomFS-Builder) to start editing it w/o interfering with the project. If you have any bugs, refer to [SciresM's Repo](https://github.com/SciresM/RomFS-Builder) or the [GBATemp thread](https://gbatemp.net/threads/release-romfs-builder.379330/)
